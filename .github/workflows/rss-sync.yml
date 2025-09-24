@@ -17,12 +17,12 @@ jobs:
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
-        node-version: '18'
+        node-version: '20'
         
     - name: Install dependencies
       run: |
         npm init -y
-        npm install rss-parser @notionhq/client
+        npm install rss-parser@3.13.0 @notionhq/client@2.2.15
         
     - name: Run RSS to Notion sync
       run: node sync-rss.js
